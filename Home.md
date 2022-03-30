@@ -7,6 +7,7 @@ How to systematically learn the system utility without relying on detailed knowl
 The paper with the details:
 https://www.researchgate.net/profile/Sona-Ghahremani/publication/326320136_Training_Prediction_Models_for_Rule-Based_Self-Adaptive_Systems/links/5b979057458515310578087f/Training-Prediction-Models-for-Rule-Based-Self-Adaptive-Systems.pdf
 
+### Bibtex
 @inproceedings{ghahremani2018training,
   title={Training prediction models for rule-based self-adaptive systems},
   author={Ghahremani, Sona and Adriano, Christian M and Giese, Holger},
